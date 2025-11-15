@@ -1,0 +1,18 @@
+# Archivos temporales de Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# Archivos de compilación
+*.dll
+*.exe
+
+# Config de usuario
+*.userprefs
+
+# Otros archivos innecesarios
+Thumbs.db
